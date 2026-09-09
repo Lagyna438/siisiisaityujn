@@ -1,0 +1,186 @@
+body {
+    background: #ff80bf; /* Мрачный матовый фон */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+#snap-btn {
+    background: #ff00ff; /* Неоново-розовый цвет кнопки */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ff00ff;
+    transition: 0.2s;
+    margin-bottom: 20px;
+}
+
+#snap-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #ff00ff;
+}
+
+
+.photo-wrapper {
+    margin-top: 10px;
+    border: 3px solid #ff00ff;
+    border-radius: 12px;
+    width: 400px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #222;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(255, 0, 255, 0.4);
+}
+
+
+#result-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+   
+    filter: sepia(1) saturate(3) hue-rotate(290deg) brightness(0.9) contrast(1.2);
+}
+.card1 {
+    width: 300px;                       
+    height: 500px;                      
+    box-shadow: 0 0 15px #6d6b6d; 
+   border-radius: 30px;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_gAn3bAkeV8nLGhBQ9M3C4TbjK6iqjk8JS4G2jmSwhQ&s=10");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    cursor: pointer;
+      transition: transform 0.3s ease; 
+      padding: 25px;
+        }
+.card1:hover {
+            
+            transform: scale(1.1); 
+       
+}  
+.card1 h1 {
+    color: #ff00ff;                      
+    font-family: 'Segoe UI', sans-serif; 
+    font-size: 32px;                    
+    font-weight: 800;                    
+    margin-bottom: 15px;               
+    text-transform: uppercase;          
+}
+
+
+
+
+
+
+.card1 p {
+    color: #332129;                      
+    font-family: 'Courier New', monospace; 
+    font-size: 16px;                     
+    line-height: 1.6;                    
+    letter-spacing: 1px;                 
+    margin: 0;                          
+    
+    /* Аккуратная зеленая подсветка текста */
+    text-shadow: 0 0 8px rgba(0, 255, 0, 0.5);
+}
+.card2 {
+    width: 300px;                       
+    height: 500px;                      
+    box-shadow: 0 0 15px #6d6b6d; 
+   border-radius: 30px;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQScI0Zntyj5Nt6mkCSWU6OIVyAwRfcNruds2iddQ-gsg&s=10");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    cursor: pointer;
+      transition: transform 0.3s ease; 
+      padding: 25px;
+        }
+.card2:hover {
+            
+            transform: scale(1.1); 
+       
+}  
+.card2 h1 {
+    color: #ff00ff;                      
+    font-family: 'Segoe UI', sans-serif; 
+    font-size: 32px;                    
+    font-weight: 800;                    
+    margin-bottom: 15px;               
+    text-transform: uppercase;          
+}
+
+
+
+
+
+
+.card2 p {
+    color: #332129;                      
+    font-family: 'Courier New', monospace; 
+    font-size: 16px;                     
+    line-height: 1.6;                    
+    letter-spacing: 1px;                 
+    margin: 0;                          
+    
+    /* Аккуратная зеленая подсветка текста */
+    text-shadow: 0 0 8px rgba(0, 255, 0, 0.5);
+}
+.card3 {
+    width: 300px;                       
+    height: 500px;                      
+    box-shadow: 0 0 15px #6d6b6d; 
+   border-radius: 30px;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrjGm0fXKkHGaAdVlwY2Z-DUWYZm2N3PJ2BTyDlGbduA&s=10");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    cursor: pointer;
+      transition: transform 0.3s ease; 
+      padding: 25px;
+        }
+.card3:hover {
+            
+            transform: scale(1.1); 
+       
+}  
+.card3 h1 {
+    color: #ff00ff;                      
+    font-family: 'Segoe UI', sans-serif; 
+    font-size: 32px;                    
+    font-weight: 800;                    
+    margin-bottom: 15px;               
+    text-transform: uppercase;          
+}
+
+
+
+
+
+
+.card3 p {
+    color: #332129;                      
+    font-family: 'Courier New', monospace; 
+    font-size: 16px;                     
+    line-height: 1.6;                    
+    letter-spacing: 1px;                 
+    margin: 0;                          
+    
+    /* Аккуратная зеленая подсветка текста */
+    text-shadow: 0 0 8px rgba(0, 255, 0, 0.5);
+}
